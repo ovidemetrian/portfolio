@@ -34,7 +34,7 @@ Ovi owns the idea, the user experience, every design decision, the hardware know
 
 ## Signature story: the four-speaker experiment
 
-As a teenager in Romania, with no money for speakers, he built four cabinets from radio parts he salvaged and traded, placed them around his room, and played "Trans-Europe Express" with cones out of phase so the train seemed to move through the room. No processing, only phase and crossovers. That idea became the **Demetrian Bridge**, "a matrix of sound." More: https://github.com/ovidemetrian/DEMETRIAN-BRIDGE
+As a teenager in Romania, with no money for speakers, he built four cabinets from radio parts he salvaged and traded, placed them around his room, and played "Trans-Europe Express" with cones out of phase so the train seemed to move through the room. No processing, only phase and crossovers. After he came to America, with far better resources, he took the idea into serious speaker prototyping and gave it its name: the **Demetrian Bridge**, "a matrix of sound." More: https://github.com/ovidemetrian/DEMETRIAN-BRIDGE
 
 ## Music and ideas
 
