@@ -299,8 +299,14 @@ h2{font-size:6.72cqw}
 #porthole .cover-side .who b{color:#fff;font-size:4cqw;font-weight:700}
 #porthole .cover-side .board{font-size:2.5cqw;margin:0}
 /* intro film: human hand to robot hand, the card holds; tap or wait to enter */
-#intro{position:absolute;inset:0;z-index:60;background:#000;display:grid;place-items:center;cursor:pointer;transition:opacity .6s ease}
-#intro video{width:100%;height:100%;object-fit:cover;display:block}
+#intro{position:absolute;inset:0;z-index:60;background:#000;display:grid;place-items:center;cursor:pointer;transition:opacity .6s ease,background-color .4s ease}
+#intro video{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .4s ease}
+/* end of film: the card sits on the site background instead of black bars */
+#intro .icard{position:absolute;left:0;right:0;top:50%;aspect-ratio:1200/673;transform:translateY(-50%);background:var(--card) center/cover;box-shadow:0 1.6cqw 4cqw rgba(0,0,0,.45);opacity:0;transition:opacity .4s ease;pointer-events:none}
+#intro.carded{background-color:transparent}
+#intro.carded video{opacity:0}
+#intro.carded .icard{opacity:1}
+#stage.intro-card>:not(#intro){visibility:hidden}
 #intro .ihint{position:absolute;left:0;right:0;bottom:6cqw;text-align:center;color:#fff;font:600 3cqw/1 var(--sans);letter-spacing:.12em;opacity:0;transition:opacity .8s}
 #intro .ihint.on{opacity:.85;animation:pulse 2.4s ease-in-out infinite}
 #intro .iskip{position:absolute;top:3cqw;right:3cqw;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:5cqw;padding:1.4cqw 3cqw;font:600 2.8cqw/1 var(--sans);cursor:pointer}
@@ -415,6 +421,7 @@ body:not(.js) #about .x{display:none}
 <div id="stage">
   <div id="intro" role="button" aria-label="Intro film. Tap to enter.">
     <video id="introV" src="splash.mp4" muted playsinline autoplay preload="auto"></video>
+    <div class="icard" aria-hidden="true"></div>
   </div>
 
   <header class="top">
@@ -838,11 +845,16 @@ A corporate presentation room at a company headquarters in Phoenix, designed, bu
   var box=document.getElementById('intro'),v=document.getElementById('introV');
   if(!box)return;
   var seen=false;try{seen=sessionStorage.getItem('ovi-intro')==='1'}catch(e){}
-  function close(){if(box.classList.contains('gone'))return;box.classList.add('gone');try{sessionStorage.setItem('ovi-intro','1')}catch(e){}setTimeout(function(){box.remove()},700)}
+  var st=document.getElementById('stage');
+  // the film darkens to black bars from about 4.4 s: swap to the card on the site background
+  function card(){if(box.classList.contains('carded'))return;box.classList.add('carded');if(st)st.classList.add('intro-card')}
+  function close(){if(box.classList.contains('gone'))return;box.classList.add('gone');if(st)st.classList.remove('intro-card');try{sessionStorage.setItem('ovi-intro','1')}catch(e){}setTimeout(function(){box.remove()},700)}
   if(seen){box.remove();return}
   box.addEventListener('click',close);
   // hold the last frame (the business card) so it can be read, then open the site
-  v.addEventListener('ended',function(){setTimeout(close,4000)});
+  function watch(){if(v.currentTime>=4.35){card();return}if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(watch)}
+  if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(watch);else v.addEventListener('timeupdate',watch);
+  v.addEventListener('ended',function(){card();setTimeout(close,4000)});
   v.addEventListener('error',close);
   var p=v.play();if(p&&p.catch)p.catch(function(){setTimeout(close,6000)});
   // safety net only: slow connections get time to buffer before we give up on the film
