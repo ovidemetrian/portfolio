@@ -2,7 +2,7 @@
 
 **[▶ Open the portfolio](https://ovidemetrian.github.io/portfolio/)**
 
-AV systems integrator, interface designer and show logistics. 20+ years building rooms, panels and live shows in Phoenix, AZ.
+Hardware-aware UI/UX designer: interfaces that control AV, lighting and audio. 20+ years building rooms, panels and live shows in Phoenix, AZ.
 
 One page, made for a phone, installable from the home screen:
 
@@ -11,7 +11,7 @@ One page, made for a phone, installable from the home screen:
 - **Live projects:** Director's Desk, BLISS, InstaJam, SONOS Panel, NoEscape Navigator and The Future Past, each one a working link.
 - **Where the work lives:** Media Content Delivery, Smart Homes by Ovi, and the Ten Laws of AI.
 
-Concept & design: Ovi Demetrian · built with Claude.
+Design by Ovi Demetrian · built with Claude.
 
 ---
 
