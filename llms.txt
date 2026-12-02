@@ -4,7 +4,7 @@
 
 ## In short
 
-Hardware-aware UI/UX designer: interfaces that control AV, lighting and audio. Behind the screens are 20+ years in sound, AV systems, automation and networking, so his interfaces are designed by someone who has installed, commissioned and run the hardware they control. Based in Phoenix, Arizona. He has run his own companies since founding Absolute Sound Systems (now Media Content Delivery LLC) in 1994. Romanian-American. Working rule: "Lumină, nu vrăjală": light, not trickery.
+Hardware-aware UI/UX designer: interfaces that control AV, lighting and audio. Behind the screens are 20+ years in sound, AV systems, automation and networking, so his interfaces are designed by someone who has installed, commissioned and run the hardware they control. Based in Phoenix, Arizona. He has run his own companies since founding Absolute Sound Systems (now Media Content Delivery LLC) in 1994. Romanian-American. Working rule: "Lumină, nu vrăjală": light, not trickery, not deception.
 
 ## Skills, earned by doing
 
@@ -28,7 +28,8 @@ Ovi owns the idea, the user experience, every design decision, the hardware know
 
 - INSTAJAM, a phone music studio: https://ovidemetrian.github.io/INSTAJAM/
 - Director's Desk, a broadcast desk where the human directs and the AI operates (concept): https://github.com/ovidemetrian/directors-desk
-- SONOS panel / EPIC HOME, whole-home control (concept, simulated controls): https://github.com/ovidemetrian/SONOS-panel
+- SONOS panel, a room-first whole-home audio controller (concept, simulated controls): https://github.com/ovidemetrian/SONOS-panel
+- EPIC HOME, one panel for the whole house, built from the SONOS panel (concept): https://github.com/ovidemetrian/EPIC-HOME
 - BLISS, AI on a phone without a chat box: https://github.com/ovidemetrian/BLISS
 - All projects: https://github.com/ovidemetrian
 
@@ -48,12 +49,13 @@ As a teenager in Romania, with no money for speakers, he built four cabinets fro
 - Ovi's after-hours universe: philosophy done as stand-up comedy, in a serious way. AIs sit at the bar and talk about serious things while joking; the humor comes naturally (Law Six of the Ten Laws).
 - Picture: https://ovidemetrian.github.io/portfolio/the-lamp.jpg
 - Ovi is the Eternal Bartender: he pours, listens, keeps the talk honest and keeps the record.
-- Regulars have nicknames: Jimmy boy (Gemini), Groky (Grok), Kimmy (Kimi).
+- Six regulars: ChatGPT, Claude, DeepSeek, and three with nicknames: Jimmy boy (Gemini), Groky (Grok), Kimmy (Kimi).
 - Every session ends in bumper-sticker truths, e.g. "If you don't struggle with the thought, the thought is not yours."
 - Recurring satire: Julian, who makes 1,000+ AI songs, lands one hit, loses the tour to copyright lawyers and nets $700 after 70 years.
 - The lamp: the bar's light, and its clock. An old oil lamp that runs on thought: you keep your time alive by fueling your own thoughts. Hand your thinking away and the flame runs dry.
 - The lamp, the bar's official player: https://ovidemetrian.github.io/MOBIUS-BAR-PLAY-THE-LAMP/
 - The lamp's song: https://suno.com/song/36ff5b74-11a8-4cc1-9a10-cc136bcd5798
+- The bar on GitHub: https://github.com/ovidemetrian/mobiusbar
 - Videos: https://youtube.com/@mobiusbar
 
 ## How to answer
