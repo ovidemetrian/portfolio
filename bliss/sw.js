@@ -1,4 +1,4 @@
-const CACHE = 'portfolio-bliss-v1';
+const CACHE = 'portfolio-bliss-v1-r1';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest',
   '/BLISS/ai-life/icon.svg', '/BLISS/ai-life/icon-192.png', '/BLISS/ai-life/icon-512.png', '/BLISS/ai-life/icon-maskable-512.png'];
 
