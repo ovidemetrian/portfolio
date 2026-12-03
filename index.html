@@ -325,6 +325,11 @@ h2{font-size:6.72cqw}
 #porthole .cover-contact{position:absolute;left:6px;right:6px;top:0;height:calc(100cqw - 11cqw - 12px - 61cqw - 4.7cqw);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.55cqw;font:500 2.35cqw/1.2 var(--mono);color:var(--dim);text-align:center;letter-spacing:.01em}
 #porthole .cover-contact b{color:#fff;font-weight:700}
 #porthole .cover-contact a{color:var(--blue);text-decoration:underline;text-underline-offset:.35cqw;text-decoration-thickness:1px}
+/* links stay blue, lifted off the busy background: dark halo + soft blue glow */
+#porthole .cover-contact a,.w5,.w5 a{color:#8fdcff;font-weight:700;text-shadow:0 0 1px #001,0 0 2px #001,0 0 4px #001,0 1px 6px rgba(0,0,12,.95),0 0 12px rgba(76,195,255,.9),0 0 22px rgba(76,195,255,.45)}
+#porthole .cover-contact span{background:rgba(2,8,28,.55);border-radius:2cqw;padding:.25cqw 1.6cqw;box-shadow:0 0 1.6cqw rgba(76,195,255,.35)}
+#porthole .cover-contact a,.w5 a{text-decoration-color:rgba(127,214,255,.9);text-decoration-thickness:1.5px}
+#porthole .cover-contact{color:#e6ecff;text-shadow:0 0 3px #000,0 1px 4px rgba(0,0,0,.95)}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes pulse{50%{opacity:.4}}
 .js .p-porthole.diving .porthole{animation:dive .8s cubic-bezier(.6,0,.4,1) forwards}
