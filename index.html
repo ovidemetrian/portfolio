@@ -315,7 +315,10 @@ h2{font-size:6.72cqw}
 #stage.on-cover .top{transform:translateY(-100%);opacity:0;pointer-events:none}
 #porthole .ph-wrap{position:relative;display:block}
 /* Dec 2 2026 · clean cover: text parked (hidden, not deleted) to bring back one piece at a time */
-#porthole .cover-contact,#porthole .cover-side .who{display:none!important}
+#porthole .cover-side .who{display:none!important}
+/* links back: one column beside the porthole, no bullets, each on its own glowing dark strip */
+#porthole .cover-contact{left:calc(6px + 61cqw + 2.5cqw)!important;right:1.5cqw!important;top:auto!important;bottom:calc(11cqw + 6px + 4cqw)!important;height:auto!important;align-items:flex-start!important;justify-content:flex-end!important;gap:1.6cqw!important;font:600 2.5cqw/1.2 var(--sans)!important;text-align:left!important}
+#porthole .cover-contact a{display:inline-block;background:rgba(2,8,28,.6);border-radius:1.6cqw;padding:.6cqw 1.5cqw;box-shadow:0 0 1.6cqw rgba(76,195,255,.4);white-space:nowrap}
 /* name + PORTFOLIO back: beside the photo, top-aligned, 6px from it */
 #porthole .cover-lane{top:3cqw!important;bottom:auto!important;left:calc(3cqw + 22cqw + 6px)!important;right:auto!important;flex-direction:column!important;align-items:flex-start!important;gap:.5cqw}
 #porthole .cover-lane{right:2cqw!important}
@@ -473,10 +476,14 @@ body:not(.js) #about .x{display:none}
         </span>
       </a>
     <div class="cover-contact">
-      <span><a href="https://www.mediacontentdelivery.com">Media Content Delivery LLC</a> · <a href="tel:+16024332222">(602) 433-2222</a></span>
-      <span><a href="mailto:ovidemetrian@gmail.com">ovidemetrian@gmail.com</a></span>
-      <span><a href="https://github.com/ovidemetrian">github.com/ovidemetrian</a> · <a href="https://www.linkedin.com/in/ovidiudemetrian">linkedin.com/in/ovidiudemetrian</a></span>
-      <span><a href="https://ovidemetrian.github.io/SYNTHIOSIS/">SYNTHIOSIS</a> · <a href="https://10lawsofai.com">10lawsofai.com</a> · <a href="https://ovidemetrian.github.io/GGI-GENIAL-GENUINE-INTELLIGENCE/">GGI Control Panel</a></span>
+      <a href="https://www.mediacontentdelivery.com">Media Content Delivery</a>
+      <a href="tel:+16024332222">(602) 433-2222</a>
+      <a href="mailto:ovidemetrian@gmail.com">Email</a>
+      <a href="https://github.com/ovidemetrian">GitHub</a>
+      <a href="https://www.linkedin.com/in/ovidiudemetrian">LinkedIn</a>
+      <a href="https://ovidemetrian.github.io/SYNTHIOSIS/">SYNTHIOSIS</a>
+      <a href="https://10lawsofai.com">10lawsofai.com</a>
+      <a href="https://ovidemetrian.github.io/GGI-GENIAL-GENUINE-INTELLIGENCE/">GGI Control Panel</a>
     </div>
     <div class="cover-lane"><span class="cl-name">Ovidiu Demetrian <span class="cl-ovi">(Ovi)</span></span><span class="cl-pfw"><span class="cl-pf tri">PORTFOLIO</span></span><p class="who"><span class="w1">UX / UI designer</span><span class="w1">AV hardware-aware engineer with AI</span><span class="w5">AI governance · <a href="https://ovidemetrian.github.io/GGI-GENIAL-GENUINE-INTELLIGENCE/">GGI</a> · <a href="https://10lawsofai.com">The Ten Laws of AI</a></span><span class="w2">Human directs. AI operates. Building with Claude</span><span class="w3">20+ years · Phoenix, AZ</span></p></div>
     <div class="cover-side">
