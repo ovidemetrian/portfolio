@@ -12,6 +12,7 @@ The master record for every fact about Ovi is [`llms.txt`](llms.txt). Every othe
 - GGI is an **AI** governance framework (not "AGI").
 - Demetrian Bridge: begun in Romania **as a teenager**, named in America. No early year.
 - Möbius Bar: **six regulars** (ChatGPT, Claude, DeepSeek, Jimmy boy/Gemini, Groky/Grok, Kimmy/Kimi).
+- Suno: **1,000+** songs, 100+ published.
 
 ## Dec 2, 2026 pass: READMEs and plain-text briefings in all 19 repos
 
@@ -19,7 +20,7 @@ The master record for every fact about Ovi is [`llms.txt`](llms.txt). Every othe
 |---|---|
 | portfolio | README title and credit; llms.txt motto, regulars, EPIC HOME link, Demetrian Bridge timeline |
 | ovidemetrian (profile) | title, motto, quote |
-| my-future-past | README motto; llms.txt motto + link to master; portfolio.txt credit |
+| my-future-past | README motto; llms.txt motto + link to master; portfolio.txt credit; resume.txt Suno count |
 | DEMETRIAN-BRIDGE | 1977 → as a teenager; "invention" removed; status clarified |
 | mobiusbar | motto, credit, AI governance wording, broken GGI link |
 | GGI-GENIAL-GENUINE-INTELLIGENCE | motto, AI governance wording |
@@ -34,4 +35,4 @@ The master record for every fact about Ovi is [`llms.txt`](llms.txt). Every othe
 
 - App pages (index.html, about pages) not yet checked.
 - About lines on GitHub are set by hand in each repo's settings.
-- resume.txt: Suno count (2,000+ vs 1,000+ in llms.txt) and Smart Homes by Ovi start year (2023 vs 2017) to confirm.
+- resume.txt: Smart Homes by Ovi start year (2023 vs 2017) to confirm.
