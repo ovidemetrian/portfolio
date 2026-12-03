@@ -336,7 +336,11 @@ h2{font-size:6.72cqw}
 #porthole .cover-contact .cc-label{display:block;color:#e6ecff;font-weight:500;font-size:2.3cqw;letter-spacing:.04em;text-transform:uppercase;margin:.8cqw 0 -.4cqw;padding:0 .4cqw;text-shadow:0 0 3px #000,0 1px 4px rgba(0,0,0,.95)}
 #porthole .cover-lane .who>.w3{display:none!important}
 #porthole .cover-lane .who>.w3::before{content:none}
-#porthole .cover-lane .cl-name{flex:none!important;text-align:left!important}
+#porthole .cover-lane .cl-name{flex:none!important;align-self:center;text-align:center!important}
+/* one white embossed look for the whole title block */
+#porthole .cover-lane .cl-pf,#porthole .cover-lane .who>.w1{background:linear-gradient(180deg,#fff 0%,#fff 48%,#e4e8f2 52%,#fff 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;filter:drop-shadow(0 0 .5px rgba(0,0,0,.95)) drop-shadow(0 0 .5px rgba(0,0,0,.8)) drop-shadow(0 .25cqw .7cqw rgba(0,0,0,.45));text-shadow:none!important}
+#porthole .cover-lane .who>.w1{font-family:var(--sans)!important;font-weight:800!important;letter-spacing:.015em}
+#porthole .cover-contact .cc-mcd{white-space:normal;max-width:100%;font-size:1.1em;letter-spacing:.02em;line-height:1.15}
 #porthole .cover-lane .cl-pfw{flex:none!important;align-self:stretch;justify-content:center!important}
 /* info bubble moves to the photo's left corner */
 #porthole .ph-info{right:auto!important;left:-1.6cqw!important}
@@ -482,7 +486,7 @@ body:not(.js) #about .x{display:none}
         </span>
       </a>
     <div class="cover-contact">
-      <span class="cc-row"><a href="https://www.mediacontentdelivery.com">Media Content Delivery</a></span>
+      <span class="cc-row cc-mcd"><a href="https://www.mediacontentdelivery.com">MEDIA CONTENT DELIVERY LLC</a></span>
       <span class="cc-row"><a href="tel:+16024332222">(602) 433-2222</a> · <a href="mailto:ovidemetrian@gmail.com">Email</a></span>
       <span class="cc-row"><a href="https://github.com/ovidemetrian">GitHub</a> · <a href="https://www.linkedin.com/in/ovidiudemetrian">LinkedIn</a></span>
       <span class="cc-label">AI governance</span>
