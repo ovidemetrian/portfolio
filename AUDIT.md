@@ -7,7 +7,7 @@ The master record for every fact about Ovi is [`llms.txt`](llms.txt). Every othe
 - Title: **Hardware-aware UI/UX designer: interfaces that control AV, lighting and audio**
 - Experience: **20+ years** in the field; companies since 1994
 - Motto: **Lumină, nu vrăjală** (Light, not trickery, not deception.)
-- Quote: **"If you don't struggle with the thought, the thought is not yours."**
+- Quote: **"If you don't struggle with a thought, the thought is not yours."**
 - Credit: **Design by Ovi Demetrian** (never "Concept & design", never "invention"); "built with Claude" kept small. GGI / Ten Laws work credits Ovi only.
 - Badge: **MADE BY OVI**. Exception: the Director's Desk bubble, which is the AI on/off switch.
 - GGI is an **AI** governance framework (not "AGI"). Kept on purpose: the "AGI vs GGI" video title and the NoEscape Navigator satire.
