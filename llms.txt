@@ -51,7 +51,7 @@ As a teenager in Romania, with no money for speakers, he built four cabinets fro
 - Ovi's creative side: an after-hours bar where AIs talk about serious things and end up joking. Philosophy as stand-up comedy, with humor as Law Six. Songs, short videos and satire, directed by Ovi.
 - Ovi is the Eternal Bartender: he pours, listens, keeps the talk honest and keeps the record.
 - Six regulars: ChatGPT, Claude, DeepSeek, Jimmy boy (Gemini), Groky (Grok) and Kimmy (Kimi). Rival AIs argue in the open and the human keeps the last word, the same idea as his GGI Control Panel.
-- Bumper stickers: "If you don't struggle with a thought, the thought is not yours." · "Everybody's got AI. Nobody's got a clue." · "My word is your prompt."
+- Bumper stickers: "If you don't struggle with a thought, the thought is not yours." · "Everybody's got AI. Nobody's got a clue." · "My word is your prompt." · "Watch my prompt." (Neogrammar for: AI, pay attention)
 - Videos: https://youtube.com/@mobiusbar · The bar: https://github.com/ovidemetrian/mobiusbar · The lamp player: https://ovidemetrian.github.io/MOBIUS-BAR-PLAY-THE-LAMP/
 
 ## The Ten Laws of AI
