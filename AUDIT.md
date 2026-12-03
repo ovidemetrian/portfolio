@@ -33,15 +33,13 @@ The master record for every fact about Ovi is [`llms.txt`](llms.txt). Every othe
 | PLAY-IT-COOL, MOBIUS-BAR-PLAY-THE-LAMP, EpicOS, CARD, THE-LAST-WORD-OF-AI, INSTAJAM | credit wording |
 | BLISS, EPIC-HOME, directors-desk | no change needed |
 
-## Dec 2, 2026 pass 2: app pages (41 files fixed, 16 published)
+## Dec 2, 2026 pass 2: app pages (done)
 
-Published and verified byte for byte: DEMETRIAN-BRIDGE page, app name and cache; Run of Show text and narration (20+ years, no 1977) and cache; manifests for GGI, Netscape, portfolio; BLISS and Director's Desk llms.txt; GGI LICENSE; SONOS CONCEPT.md and INFO.md; show box README.
+All fixed pages published across 18 repos and checked against the reviewed fixes: credits, motto, quote, years (20+), AI governance wording, MADE BY OVI badges, Demetrian Bridge (no 1977, no "fifty years"), Run of Show text and narration. Every changed app had its cache version bumped (suffix `-r1`) so installed copies update.
 
-Fixed, waiting to publish (too large for the connector, needs the GitHub link):
-ACTION, BLISS/ai-life, CARD, EPIC-HOME (panel + server page), GGI panel, INSTAJAM (3 pages), Möbius Bar Player + Mini, NoEscape Navigator (2 pages), PLAY-IT-COOL, SYNTHIOSIS (hub + Neogrammar), THE-LAST-WORD-OF-AI, Director's Desk page, Möbius Bar Desk, The Future Past (main + Run of Show page), portfolio (main + BLISS copy), and code comments in EpicOS and the show box.
+Left as is on purpose: the Director's Desk AI-switch bubble, the "AGI vs GGI" video title, the NoEscape Navigator satire lines, and code comments in EpicOS (its repo rebuilds a 3 GB image on every push).
 
 ## Still open
 
-- Publish the waiting files above, with each app's cache bumped.
 - The Future Past "Thirty Years" chapter: keep or change (Ovi to decide).
 - About lines on GitHub are set by hand in each repo's settings.
