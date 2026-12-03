@@ -1,7 +1,7 @@
 {
   "name": "Portfolio · Ovi Demetrian",
   "short_name": "Portfolio",
-  "description": "Ovi Demetrian's portfolio, one square page at a time. Concept & design by Ovi, built with Claude.",
+  "description": "Ovi Demetrian's portfolio, one square page at a time. Design by Ovi, built with Claude.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
