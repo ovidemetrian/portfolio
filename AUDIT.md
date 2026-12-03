@@ -9,13 +9,14 @@ The master record for every fact about Ovi is [`llms.txt`](llms.txt). Every othe
 - Motto: **Lumină, nu vrăjală** (Light, not trickery, not deception.)
 - Quote: **"If you don't struggle with the thought, the thought is not yours."**
 - Credit: **Design by Ovi Demetrian** (never "Concept & design", never "invention"); "built with Claude" kept small. GGI / Ten Laws work credits Ovi only.
-- GGI is an **AI** governance framework (not "AGI").
-- Demetrian Bridge: begun in Romania **as a teenager**, named in America. No early year.
+- Badge: **MADE BY OVI**. Exception: the Director's Desk bubble, which is the AI on/off switch.
+- GGI is an **AI** governance framework (not "AGI"). Kept on purpose: the "AGI vs GGI" video title and the NoEscape Navigator satire.
+- Demetrian Bridge: begun in Romania **as a teenager**, named in America. No early year, no "fifty years".
 - Möbius Bar: **six regulars** (ChatGPT, Claude, DeepSeek, Jimmy boy/Gemini, Groky/Grok, Kimmy/Kimi).
 - Suno: **1,000+** songs, 100+ published.
 - Smart Homes by Ovi: **2017 – now**, smart-home division of Media Content Delivery; website launched 2023.
 
-## Dec 2, 2026 pass: READMEs and plain-text briefings in all 19 repos
+## Dec 2, 2026 pass 1: READMEs and plain-text briefings in all 19 repos (done)
 
 | Repo | Fixed |
 |---|---|
@@ -32,7 +33,15 @@ The master record for every fact about Ovi is [`llms.txt`](llms.txt). Every othe
 | PLAY-IT-COOL, MOBIUS-BAR-PLAY-THE-LAMP, EpicOS, CARD, THE-LAST-WORD-OF-AI, INSTAJAM | credit wording |
 | BLISS, EPIC-HOME, directors-desk | no change needed |
 
+## Dec 2, 2026 pass 2: app pages (41 files fixed, 16 published)
+
+Published and verified byte for byte: DEMETRIAN-BRIDGE page, app name and cache; Run of Show text and narration (20+ years, no 1977) and cache; manifests for GGI, Netscape, portfolio; BLISS and Director's Desk llms.txt; GGI LICENSE; SONOS CONCEPT.md and INFO.md; show box README.
+
+Fixed, waiting to publish (too large for the connector, needs the GitHub link):
+ACTION, BLISS/ai-life, CARD, EPIC-HOME (panel + server page), GGI panel, INSTAJAM (3 pages), Möbius Bar Player + Mini, NoEscape Navigator (2 pages), PLAY-IT-COOL, SYNTHIOSIS (hub + Neogrammar), THE-LAST-WORD-OF-AI, Director's Desk page, Möbius Bar Desk, The Future Past (main + Run of Show page), portfolio (main + BLISS copy), and code comments in EpicOS and the show box.
+
 ## Still open
 
-- App pages (index.html, about pages) not yet checked.
+- Publish the waiting files above, with each app's cache bumped.
+- The Future Past "Thirty Years" chapter: keep or change (Ovi to decide).
 - About lines on GitHub are set by hand in each repo's settings.
