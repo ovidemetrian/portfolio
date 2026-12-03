@@ -317,7 +317,7 @@ h2{font-size:6.72cqw}
 /* Dec 2 2026 · clean cover: text parked (hidden, not deleted) to bring back one piece at a time */
 #porthole .cover-side .who{display:none!important}
 /* links back: one column beside the porthole, no bullets, each on its own glowing dark strip */
-#porthole .cover-contact{left:calc(6px + 61cqw + 1.5cqw)!important;right:1cqw!important;top:calc(100cqw - 11cqw - 6px - 30.5cqw)!important;bottom:auto!important;transform:translateY(-50%);height:auto!important;align-items:flex-start!important;justify-content:center!important;gap:1.3cqw!important;font:600 2.72cqw/1.2 var(--sans)!important;text-align:left!important}
+#porthole .cover-contact{left:calc(4cqw + 44cqw + 2cqw)!important;right:2cqw!important;top:calc(100cqw - 11cqw - 6px - 22cqw)!important;bottom:auto!important;transform:translateY(-50%);height:auto!important;align-items:center!important;justify-content:center!important;gap:1.3cqw!important;font:600 2.72cqw/1.2 var(--sans)!important;text-align:left!important}
 #porthole .cover-contact .cc-row{display:inline-block;background:rgba(2,8,28,.6);border-radius:1.6cqw;padding:.55cqw 1.5cqw;box-shadow:0 0 1.6cqw rgba(76,195,255,.4);white-space:nowrap;color:#cfe8ff}
 /* name + PORTFOLIO back: beside the photo, top-aligned, 6px from it */
 #porthole .cover-lane{top:3cqw!important;bottom:auto!important;left:calc(3cqw + 22cqw + 1cqw + 6px)!important;right:auto!important;width:max-content;flex-direction:column!important;align-items:flex-start!important;gap:1.2cqw}
@@ -333,14 +333,18 @@ h2{font-size:6.72cqw}
 #porthole .cover-lane .who>.w1{display:block;font-size:3.8cqw!important;font-weight:700;line-height:1.25}
 #porthole .cover-lane .who>.w1::before{content:none!important}
 #porthole .cover-lane .who>.w1b{margin-top:.3cqw}
-#porthole .cover-contact .cc-label{display:block;color:#e6ecff;font-weight:500;font-size:2.3cqw;letter-spacing:.04em;text-transform:uppercase;margin:.8cqw 0 -.4cqw;padding:0 .4cqw;text-shadow:0 0 3px #000,0 1px 4px rgba(0,0,0,.95)}
+#porthole .cover-contact .cc-label{display:block;color:#e6ecff;font-weight:500;font-size:2.3cqw;letter-spacing:.04em;text-transform:uppercase;margin:0 0 -.2cqw;padding:0 .4cqw;text-shadow:0 0 3px #000,0 1px 4px rgba(0,0,0,.95)}
 #porthole .cover-lane .who>.w3{display:none!important}
 #porthole .cover-lane .who>.w3::before{content:none}
 #porthole .cover-lane .cl-name{flex:none!important;align-self:center;text-align:center!important}
 /* one white embossed look for the whole title block */
 #porthole .cover-lane .cl-pf,#porthole .cover-lane .who>.w1{background:linear-gradient(180deg,#fff 0%,#fff 48%,#e4e8f2 52%,#fff 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;filter:drop-shadow(0 0 .5px rgba(0,0,0,.95)) drop-shadow(0 0 .5px rgba(0,0,0,.8)) drop-shadow(0 .25cqw .7cqw rgba(0,0,0,.45));text-shadow:none!important}
 #porthole .cover-lane .who>.w1{font-family:var(--sans)!important;font-weight:800!important;letter-spacing:.015em}
-#porthole .cover-contact .cc-mcd{white-space:normal;max-width:100%;font-size:1.1em;letter-spacing:.02em;line-height:1.15}
+#porthole .porthole{width:44cqw!important;height:44cqw!important;left:4cqw!important}
+#porthole .cc-top{position:absolute;left:0;right:0;top:29cqw;display:flex;flex-direction:column;align-items:center;gap:.9cqw;font:600 2.72cqw/1.2 var(--sans);z-index:2}
+#porthole .cc-top .cc-row,#porthole .cover-contact .cc-row{display:inline-block;background:rgba(2,8,28,.6);border-radius:1.6cqw;padding:.4cqw 1.6cqw;box-shadow:0 0 1.6cqw rgba(76,195,255,.4);white-space:nowrap;color:#cfe8ff}
+#porthole .cc-top a{color:#8fdcff;font-weight:700;text-decoration:underline;text-decoration-color:rgba(127,214,255,.9);text-decoration-thickness:1.5px;text-underline-offset:.35cqw;text-shadow:0 0 1px #001,0 0 2px #001,0 0 4px #001,0 1px 6px rgba(0,0,12,.95),0 0 12px rgba(76,195,255,.9),0 0 22px rgba(76,195,255,.45)}
+#porthole .cc-top .cc-mcd{font-size:1.12em;letter-spacing:.03em}
 #porthole .cover-lane .cl-pfw{flex:none!important;align-self:stretch;justify-content:center!important}
 /* info bubble moves to the photo's left corner */
 #porthole .ph-info{right:auto!important;left:-1.6cqw!important}
@@ -485,10 +489,12 @@ body:not(.js) #about .x{display:none}
           <span class="cd" id="cd"></span>
         </span>
       </a>
-    <div class="cover-contact">
+    <div class="cc-top">
       <span class="cc-row cc-mcd"><a href="https://www.mediacontentdelivery.com">MEDIA CONTENT DELIVERY LLC</a></span>
       <span class="cc-row"><a href="tel:+16024332222">(602) 433-2222</a> · <a href="mailto:ovidemetrian@gmail.com">Email</a></span>
       <span class="cc-row"><a href="https://github.com/ovidemetrian">GitHub</a> · <a href="https://www.linkedin.com/in/ovidiudemetrian">LinkedIn</a></span>
+    </div>
+    <div class="cover-contact">
       <span class="cc-label">AI governance</span>
       <span class="cc-row"><a href="https://ovidemetrian.github.io/SYNTHIOSIS/">SYNTHIOSIS</a></span>
       <span class="cc-row"><a href="https://ovidemetrian.github.io/GGI-GENIAL-GENUINE-INTELLIGENCE/">GGI Control Panel</a></span>
