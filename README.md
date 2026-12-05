@@ -21,3 +21,6 @@ Design by Ovi Demetrian · built with Claude.
 - Room photos are `room-1.jpg` … `room-5.jpg`; replace a file with the same name to swap a photo.
 - After editing files, change `VERSION` in `sw.js` so phones pick up the update.
 - `og-image.png` is the square preview card LinkedIn shows when the link is shared.
+
+## License
+© 2026 Ovidiu Demetrian (Ovi) / Media Content Delivery LLC. All rights reserved. See [LICENSE](LICENSE). No reuse, redistribution or AI training without written permission.
