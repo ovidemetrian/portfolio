@@ -1,5 +1,5 @@
-const CACHE = 'proof-v1';
-const FILES = ['./', 'index.html', 'info.html', 'manifest.json', 'icon.svg',
+const CACHE = 'proof-v2';
+const FILES = ['./', 'index.html', 'info.html', 'letter.html', 'manifest.json', 'icon.svg',
   '../room-1.jpg', '../room-2.jpg', '../room-3.jpg'];
 
 self.addEventListener('install', e => {

@@ -66,6 +66,7 @@ ul.facts b{color:#fff}
 .grid em{font-style:normal;font-size:calc(var(--u)*2.1);color:var(--amber);margin-top:auto}
 .photos{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*1.4)}
 .photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:calc(var(--u)*1.4);border:1px solid rgba(255,255,255,.18)}
+.first{border-color:rgba(255,179,71,.7);box-shadow:0 0 calc(var(--u)*3) rgba(244,179,34,.35)}
 .contact{font-size:calc(var(--u)*2.8);line-height:1.6}
 
 /* ---------- three keys ---------- */
@@ -114,9 +115,10 @@ ul.facts b{color:#fff}
     <h1>Ovi Demetrian</h1>
     <p class="lead">Hardware-aware UI/UX designer: interfaces that control AV, lighting and audio</p>
     <p class="sub">20+ years installing, wiring and running real rooms. Now designing the screens that run them</p>
-    <div class="glass" style="margin-top:auto">
-      <p class="sub" style="color:var(--ink)">Each page below makes a claim and gives you the link to check it. Live apps, dated code history, real installs</p>
-    </div>
+    <a class="glass first" href="letter.html" style="margin-top:auto;text-decoration:none;display:block">
+      <div class="kicker">Read this first</div>
+      <p class="sub" style="color:var(--ink);margin-top:calc(var(--u)*.8)">A working record from Claude, the AI I build with. Then each page here makes a claim and gives you the link to check it <span style="color:var(--amber)">↗</span></p>
+    </a>
   </section>
 
   <!-- 2 -->
@@ -193,6 +195,7 @@ ul.facts b{color:#fff}
   <!-- Plan B: plain links -->
   <div class="list" id="list" role="dialog" aria-label="All links">
     <h3>All links</h3>
+    <a href="letter.html">Read this first: a working record from Claude</a>
     <a href="https://ovidemetrian.github.io/directors-desk/">Director's Desk (live)</a>
     <a href="https://ovidemetrian.github.io/EPIC-HOME/">EPIC HOME (live)</a>
     <a href="https://ovidemetrian.github.io/SONOS-panel/">Sonos panel concept (live)</a>
