@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Proof · Ovi Demetrian</title>
+<meta name="description" content="Ovi Demetrian, hardware-aware UI/UX designer. One link: every claim opens and can be checked.">
+<meta name="theme-color" content="#0a1230">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<style>
+:root{
+  --s:min(100vw,100dvh);
+  --u:calc(var(--s)/100);
+  --ink:#f6f1e8; --dim:#c9c3d6; --amber:#ffb347; --navy:#0a1230;
+  --red:#74091c; --or1:#d97a06; --or2:#f4b322; --blue:#0d2a78;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#05081a;color:var(--ink);font-family:"Helvetica Neue",Arial,sans-serif;overflow:hidden}
+a{color:inherit}
+
+/* ---------- background: amber left, navy right, lava lamp + rays + sparkles ---------- */
+.bg{position:fixed;inset:0;overflow:hidden;background:linear-gradient(90deg,#3a1a06 0%,#24183a 50%,#050a24 85%,#02040f 100%)}
+.blob{position:absolute;border-radius:50%;filter:blur(calc(var(--u)*9));opacity:.85;mix-blend-mode:screen}
+.b1{width:70vmax;height:70vmax;left:-25vmax;top:-10vmax;background:radial-gradient(circle,#ff9a1f 0%,#e2560e 45%,transparent 70%);animation:lava1 26s ease-in-out infinite alternate}
+.b2{width:60vmax;height:60vmax;left:-10vmax;bottom:-30vmax;background:radial-gradient(circle,#ffc04a 0%,#c4400c 50%,transparent 72%);animation:lava2 31s ease-in-out infinite alternate}
+.b3{width:70vmax;height:70vmax;right:-25vmax;top:-20vmax;background:radial-gradient(circle,#2b5cff 0%,#0d2a78 50%,transparent 72%);animation:lava3 29s ease-in-out infinite alternate}
+.b4{width:55vmax;height:55vmax;right:-15vmax;bottom:-25vmax;background:radial-gradient(circle,#1c3fb8 0%,#060d33 60%,transparent 75%);animation:lava1 35s ease-in-out infinite alternate-reverse}
+@keyframes lava1{to{transform:translate(12vmax,10vmax) scale(1.15)}}
+@keyframes lava2{to{transform:translate(10vmax,-14vmax) scale(.9)}}
+@keyframes lava3{to{transform:translate(-14vmax,12vmax) scale(1.1)}}
+.edge{position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,rgba(1,3,14,.75) 100%)}
+.rays{position:absolute;left:50%;top:50%;width:200vmax;height:200vmax;margin:-100vmax 0 0 -100vmax;
+  background:repeating-conic-gradient(from 0deg,rgba(255,220,170,.07) 0deg 4deg,transparent 4deg 18deg);
+  animation:spin 140s linear infinite;mask:radial-gradient(circle,#000 0%,transparent 60%);-webkit-mask:radial-gradient(circle,#000 0%,transparent 60%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spark{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 6px 2px rgba(255,230,180,.8);animation:tw 4s ease-in-out infinite;opacity:0}
+@keyframes tw{50%{opacity:1}}
+
+/* ---------- fixed square stage ---------- */
+.stage{position:fixed;left:50%;top:50%;width:var(--s);height:var(--s);transform:translate(-50%,-50%);
+  padding:calc(var(--u)*7) calc(var(--u)*7) calc(var(--u)*17);display:flex;flex-direction:column}
+.page{position:absolute;inset:calc(var(--u)*7) calc(var(--u)*7) calc(var(--u)*17);display:flex;flex-direction:column;gap:calc(var(--u)*2.2);
+  opacity:0;transform:translateX(calc(var(--u)*4));transition:opacity .5s,transform .5s;pointer-events:none}
+.page.on{opacity:1;transform:none;pointer-events:auto}
+.kicker{font-size:calc(var(--u)*2.4);letter-spacing:.3em;text-transform:uppercase;color:var(--amber)}
+h1{font-size:calc(var(--u)*8.5);line-height:1;font-weight:800;letter-spacing:-.02em}
+h2{font-size:calc(var(--u)*6);line-height:1.05;font-weight:800;letter-spacing:-.01em}
+.lead{font-size:calc(var(--u)*3.4);line-height:1.35;color:var(--ink)}
+.sub{font-size:calc(var(--u)*2.8);line-height:1.4;color:var(--dim)}
+ul.facts{list-style:none;display:flex;flex-direction:column;gap:calc(var(--u)*1.6)}
+ul.facts li{font-size:calc(var(--u)*2.9);line-height:1.35;padding-left:calc(var(--u)*3);position:relative}
+ul.facts li::before{content:"";position:absolute;left:0;top:.55em;width:calc(var(--u)*1.2);height:calc(var(--u)*1.2);border-radius:50%;background:var(--amber);box-shadow:0 0 8px var(--amber)}
+ul.facts b{color:#fff}
+.glass{background:rgba(10,14,40,.42);border:1px solid rgba(255,255,255,.14);border-radius:calc(var(--u)*2);padding:calc(var(--u)*2.4) calc(var(--u)*2.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.check{display:flex;flex-wrap:wrap;gap:calc(var(--u)*1.4);margin-top:auto}
+.check a{font-size:calc(var(--u)*2.4);text-decoration:none;padding:calc(var(--u)*1.2) calc(var(--u)*2);border-radius:calc(var(--u)*5);
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,179,71,.55);white-space:nowrap}
+.check a::after{content:" ↗";color:var(--amber)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*1.8)}
+.grid a{text-decoration:none;display:block}
+.grid .glass{height:100%;display:flex;flex-direction:column;gap:calc(var(--u)*.8)}
+.grid strong{font-size:calc(var(--u)*3.2)}
+.grid span{font-size:calc(var(--u)*2.3);line-height:1.35;color:var(--dim)}
+.grid em{font-style:normal;font-size:calc(var(--u)*2.1);color:var(--amber);margin-top:auto}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*1.4)}
+.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:calc(var(--u)*1.4);border:1px solid rgba(255,255,255,.18)}
+.contact{font-size:calc(var(--u)*2.8);line-height:1.6}
+
+/* ---------- three keys ---------- */
+.keys{position:absolute;left:calc(var(--u)*7);right:calc(var(--u)*7);bottom:calc(var(--u)*5);display:flex;gap:calc(var(--u)*2.4);align-items:center}
+.key{flex:1;height:calc(var(--u)*8.5);border:0;border-radius:calc(var(--u)*1.8);color:#fff;font-weight:800;letter-spacing:.14em;
+  font-size:calc(var(--u)*2.5);cursor:pointer;position:relative;
+  box-shadow:0 calc(var(--u)*.9) 0 rgba(0,0,0,.55),inset 0 2px 0 rgba(255,255,255,.28),inset 0 -3px 0 rgba(0,0,0,.25);transition:transform .08s,box-shadow .08s,filter .2s}
+.key:active{transform:translateY(calc(var(--u)*.8));box-shadow:0 calc(var(--u)*.1) 0 rgba(0,0,0,.55),inset 0 2px 0 rgba(255,255,255,.2)}
+.k-red{background:linear-gradient(#8e0f26,var(--red))}
+.k-or{background:linear-gradient(180deg,var(--or2),var(--or1));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+.k-blue{background:linear-gradient(#173a9c,var(--blue))}
+.key.glow{filter:brightness(1.12);box-shadow:0 calc(var(--u)*.9) 0 rgba(0,0,0,.55),0 0 calc(var(--u)*3) rgba(244,179,34,.75),inset 0 2px 0 rgba(255,255,255,.3)}
+.key[disabled]{opacity:.35;cursor:default}
+.dots{position:absolute;left:0;right:0;bottom:calc(var(--u)*1.8);display:flex;justify-content:center;gap:calc(var(--u)*1.2)}
+.dots i{width:calc(var(--u)*1.1);height:calc(var(--u)*1.1);border-radius:50%;background:rgba(255,255,255,.28)}
+.dots i.on{background:var(--amber);box-shadow:0 0 8px var(--amber)}
+
+/* ---------- plain links overlay (Plan B) ---------- */
+.list{position:absolute;inset:0;background:rgba(4,7,22,.94);padding:calc(var(--u)*7);display:none;flex-direction:column;gap:calc(var(--u)*1.2);overflow:auto;z-index:5}
+.list.on{display:flex}
+.list h3{font-size:calc(var(--u)*4);margin-bottom:calc(var(--u)*1)}
+.list a{font-size:calc(var(--u)*2.8);color:#8fb4ff}
+.list button{margin-top:calc(var(--u)*2)}
+
+/* ---------- MADE BY OVI badge ---------- */
+.badge{position:fixed;right:14px;top:14px;z-index:9;padding:8px 14px;border-radius:999px;font:800 11px/1 Arial,sans-serif;letter-spacing:.18em;
+  color:#fff;text-decoration:none;background:linear-gradient(90deg,var(--or1),#b0300d 50%,var(--blue));
+  box-shadow:0 0 14px rgba(244,179,34,.7),0 0 28px rgba(43,92,255,.45);animation:pulse 3s ease-in-out infinite;touch-action:none;user-select:none;-webkit-user-select:none}
+@keyframes pulse{50%{box-shadow:0 0 22px rgba(244,179,34,.95),0 0 40px rgba(43,92,255,.7)}}
+@media (prefers-reduced-motion:reduce){.blob,.rays,.spark,.badge{animation:none}.page{transition:none}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
+  <div class="edge"></div><div class="rays"></div>
+</div>
+
+<a class="badge" id="badge" href="info.html">MADE BY OVI</a>
+
+<main class="stage" id="stage">
+
+  <!-- 1 -->
+  <section class="page on" aria-label="Who">
+    <div class="kicker">One link · everything opens</div>
+    <h1>Ovi Demetrian</h1>
+    <p class="lead">Hardware-aware UI/UX designer: interfaces that control AV, lighting and audio</p>
+    <p class="sub">20+ years installing, wiring and running real rooms. Now designing the screens that run them</p>
+    <div class="glass" style="margin-top:auto">
+      <p class="sub" style="color:var(--ink)">Each page below makes a claim and gives you the link to check it. Live apps, dated code history, real installs</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="page" aria-label="Hardware">
+    <div class="kicker">01 · The hardware</div>
+    <h2>Installer first</h2>
+    <ul class="facts">
+      <li><b>Media Content Delivery LLC</b>, founded 1994: audio and video for the last ten feet of the customer experience</li>
+      <li><b>Smart Homes by Ovi</b>: luxury residential AV and smart-home integration across Crestron, Lutron, Control4 and Sonos</li>
+      <li><b>AV over IP</b>: Dante audio, HDMI-over-IP, NDI, managed switches with VLANs, multicast and QoS. Platform-agnostic</li>
+    </ul>
+    <div class="check">
+      <a href="https://www.mediacontentdelivery.com" target="_blank" rel="noopener">mediacontentdelivery.com</a>
+      <a href="https://www.smarthomesbyovi.com" target="_blank" rel="noopener">smarthomesbyovi.com</a>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="page" aria-label="The room">
+    <div class="kicker">02 · The room</div>
+    <h2>A broadcast room, end to end</h2>
+    <p class="sub" style="color:var(--ink)">Corporate presentation room at a company headquarters in Phoenix: two-way broadcast to and from live events, podcast and presentation studio, video mixing, lighting. Designed, built and delivered by me</p>
+    <div class="photos">
+      <img src="../room-1.jpg" alt="Presentation room, view 1" loading="lazy">
+      <img src="../room-2.jpg" alt="Presentation room, view 2" loading="lazy">
+      <img src="../room-3.jpg" alt="Presentation room, view 3" loading="lazy">
+    </div>
+    <p class="sub">Live work: video switcher, live audio mix, PTZ cameras, streaming out over RTMP, SRT and HLS</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="page" aria-label="Interfaces">
+    <div class="kicker">03 · The interfaces</div>
+    <h2>Screens that run hardware</h2>
+    <div class="grid">
+      <a href="https://ovidemetrian.github.io/directors-desk/" target="_blank" rel="noopener"><div class="glass"><strong>Director's Desk</strong><span>Tablet broadcast desk: cameras, sound and lights on cue</span><em>Open live ↗</em></div></a>
+      <a href="https://ovidemetrian.github.io/EPIC-HOME/" target="_blank" rel="noopener"><div class="glass"><strong>EPIC HOME</strong><span>One panel for the whole house: sound, lights, climate, security</span><em>Open live ↗</em></div></a>
+      <a href="https://ovidemetrian.github.io/SONOS-panel/" target="_blank" rel="noopener"><div class="glass"><strong>Sonos panel concept</strong><span>Room-first whole-home audio controller. Unofficial concept</span><em>Open live ↗</em></div></a>
+      <a href="https://ovidemetrian.github.io/BLISS/" target="_blank" rel="noopener"><div class="glass"><strong>BLISS</strong><span>Talking to AI on a phone without the chat box</span><em>Open live ↗</em></div></a>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="page" aria-label="Show logistics">
+    <div class="kicker">04 · The logistics</div>
+    <h2>Running the show, not just the screen</h2>
+    <ul class="facts">
+      <li><b>Call sheet</b>: the director assigns each crew member a role, and each phone gets only that role's tasks (Crew Radio)</li>
+      <li><b>Show box on EpicOS</b>: the show network runs locally, with no internet in the show path</li>
+      <li><b>Checklist before cues</b>: nothing goes live until every connection is checked and the room reads ready</li>
+    </ul>
+    <div class="check">
+      <a href="https://github.com/ovidemetrian/directors-desk" target="_blank" rel="noopener">Desk code</a>
+      <a href="https://github.com/ovidemetrian/EpicOS" target="_blank" rel="noopener">EpicOS code</a>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="page" aria-label="How it is built">
+    <div class="kicker">05 · How it's built</div>
+    <h2>My design, built with Claude</h2>
+    <p class="sub" style="color:var(--ink)">I set the UX, the hardware logic and the show rules. Claude writes the code with me. Every change is dated in public GitHub history, so the work can be checked, not just described</p>
+    <div class="glass contact">
+      ovidemetrian@gmail.com<br>
+      (602) 433-2222 · Phoenix, Arizona
+    </div>
+    <div class="check">
+      <a href="https://github.com/ovidemetrian" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://ovidemetrian.github.io/my-future-past/" target="_blank" rel="noopener">Résumé</a>
+      <a href="https://ovidemetrian.github.io/portfolio/" target="_blank" rel="noopener">Portfolio</a>
+    </div>
+  </section>
+
+  <!-- Plan B: plain links -->
+  <div class="list" id="list" role="dialog" aria-label="All links">
+    <h3>All links</h3>
+    <a href="https://ovidemetrian.github.io/directors-desk/">Director's Desk (live)</a>
+    <a href="https://ovidemetrian.github.io/EPIC-HOME/">EPIC HOME (live)</a>
+    <a href="https://ovidemetrian.github.io/SONOS-panel/">Sonos panel concept (live)</a>
+    <a href="https://ovidemetrian.github.io/BLISS/">BLISS (live)</a>
+    <a href="https://github.com/ovidemetrian/directors-desk">Director's Desk code</a>
+    <a href="https://github.com/ovidemetrian/EpicOS">EpicOS code</a>
+    <a href="https://ovidemetrian.github.io/my-future-past/">Résumé</a>
+    <a href="https://ovidemetrian.github.io/portfolio/">Portfolio</a>
+    <a href="https://github.com/ovidemetrian">GitHub profile</a>
+    <a href="https://www.mediacontentdelivery.com">mediacontentdelivery.com</a>
+    <a href="https://www.smarthomesbyovi.com">smarthomesbyovi.com</a>
+    <a href="mailto:ovidemetrian@gmail.com">ovidemetrian@gmail.com</a>
+    <button class="key k-blue" id="closeList">CLOSE</button>
+  </div>
+
+  <div class="keys">
+    <button class="key k-red" id="back" aria-label="Previous page">◀ BACK</button>
+    <button class="key k-blue" id="links" aria-label="All links">LINKS</button>
+    <button class="key k-or glow" id="next" aria-label="Next page">NEXT ▶</button>
+  </div>
+  <div class="dots" id="dots"></div>
+</main>
+
+<noscript><p style="position:fixed;bottom:0;left:0;right:0;padding:12px;background:#000;text-align:center">
+<a href="info.html">Plain list of all links</a></p></noscript>
+
+<script>
+(function(){
+  var pages=[].slice.call(document.querySelectorAll('.page')),i=0;
+  var back=document.getElementById('back'),next=document.getElementById('next'),dots=document.getElementById('dots');
+  pages.forEach(function(){dots.appendChild(document.createElement('i'))});
+  function show(n){
+    i=Math.max(0,Math.min(pages.length-1,n));
+    pages.forEach(function(p,k){p.classList.toggle('on',k===i)});
+    [].forEach.call(dots.children,function(d,k){d.classList.toggle('on',k===i)});
+    back.disabled=i===0; next.disabled=i===pages.length-1;
+    next.classList.toggle('glow',i<pages.length-1);
+    try{history.replaceState(null,'','#'+(i+1))}catch(e){}
+  }
+  back.onclick=function(){show(i-1)}; next.onclick=function(){show(i+1)};
+  var list=document.getElementById('list');
+  document.getElementById('links').onclick=function(){list.classList.add('on')};
+  document.getElementById('closeList').onclick=function(){list.classList.remove('on')};
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1);if(e.key==='Escape')list.classList.remove('on')});
+  var x0=null;
+  document.getElementById('stage').addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  document.getElementById('stage').addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)show(i+(dx<0?1:-1));x0=null},{passive:true});
+  var h=parseInt(location.hash.slice(1),10); show(h>0?h-1:0);
+
+  // sparkles
+  var bg=document.querySelector('.bg');
+  for(var s=0;s<28;s++){var d=document.createElement('div');d.className='spark';
+    d.style.left=Math.random()*100+'%';d.style.top=Math.random()*100+'%';d.style.animationDelay=(Math.random()*4)+'s';d.style.animationDuration=(3+Math.random()*4)+'s';bg.appendChild(d)}
+
+  // draggable badge: drag moves it, a tap opens info
+  var b=document.getElementById('badge'),drag=null,moved=false;
+  b.addEventListener('pointerdown',function(e){drag={x:e.clientX,y:e.clientY,l:b.offsetLeft,t:b.offsetTop};moved=false;b.setPointerCapture(e.pointerId)});
+  b.addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>6)moved=true;
+    if(moved){b.style.right='auto';b.style.left=(drag.l+dx)+'px';b.style.top=(drag.t+dy)+'px'}});
+  b.addEventListener('pointerup',function(){drag=null});
+  b.addEventListener('click',function(e){if(moved){e.preventDefault();moved=false}});
+
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){})}
+})();
+</script>
+</body>
+</html>
