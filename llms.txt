@@ -29,7 +29,7 @@ Ovi learned his trade by building, fixing and delivering, not in a classroom. Hi
 Ovi owns the idea, the user experience, every design decision, the hardware knowledge, the testing, and the final call. Code is written together with Claude, to his direction; he says so openly. Working prototypes run as live simulations in the browser.
 
 - INSTAJAM, a phone music studio: https://ovidemetrian.github.io/INSTAJAM/
-- Director's Desk, a tablet broadcast desk that runs sound, video and lighting from one cue, with crew phones as silent radios and a green check only when the gear itself confirms (working prototype; open connector standard included): https://ovidemetrian.github.io/directors-desk/ (code: https://github.com/ovidemetrian/directors-desk)
+- Director's Desk, a tablet broadcast desk that runs sound, video, lighting and graphics (titling, lower thirds, backgrounds from his BACKSTAGE generator) from one cue, with crew phones as silent radios and a green check only when the gear itself confirms (working prototype; open connector standard included): https://ovidemetrian.github.io/directors-desk/ (code: https://github.com/ovidemetrian/directors-desk)
 - SONOS panel, a room-first whole-home audio controller (working prototype): https://ovidemetrian.github.io/SONOS-panel/ (code: https://github.com/ovidemetrian/SONOS-panel)
 - EPIC HOME, one panel for the whole house, built from the SONOS panel (working prototype): https://ovidemetrian.github.io/EPIC-HOME/ (code: https://github.com/ovidemetrian/EPIC-HOME)
 - BLISS, AI on a phone without a chat box: https://ovidemetrian.github.io/BLISS/ (code: https://github.com/ovidemetrian/BLISS)
