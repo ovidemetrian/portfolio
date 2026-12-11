@@ -32,6 +32,7 @@ Ovi owns the idea, the user experience, every design decision, the hardware know
 - Director's Desk, a tablet broadcast desk that runs sound, video, lighting and graphics (titling, lower thirds, backgrounds from his BACKSTAGE generator) from one cue, with crew phones as silent radios and a green check only when the gear itself confirms (working prototype; open connector standard included): https://ovidemetrian.github.io/directors-desk/ (code: https://github.com/ovidemetrian/directors-desk)
 - SONOS panel, a room-first whole-home audio controller (working prototype): https://ovidemetrian.github.io/SONOS-panel/ (code: https://github.com/ovidemetrian/SONOS-panel)
 - EPIC HOME, one panel for the whole house, built from the SONOS panel (working prototype): https://ovidemetrian.github.io/EPIC-HOME/ (code: https://github.com/ovidemetrian/EPIC-HOME)
+- BACKSTAGE, background and green-screen plate generator; its pro edition feeds the Director's Desk: https://ovidemetrian.github.io/BACKSTAGE/ (code: https://github.com/ovidemetrian/BACKSTAGE)
 - BLISS, AI on a phone without a chat box: https://ovidemetrian.github.io/BLISS/ (code: https://github.com/ovidemetrian/BLISS)
 - All projects: https://github.com/ovidemetrian
 
